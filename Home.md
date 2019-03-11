@@ -7,9 +7,9 @@
 |2.|Rack|Fibre|(40X2X4) cm|1|-|
 |3.|Pinion|Fibre|4.5 cm(diameter)|3|-|
 |4.|Slider|Fibre||1|Cutting|
-|5.|DC motor|-|12V, 60 rpm|3|-|
+|5.|DC motor|-|12V, 120 rpm|3|-|
 |6.|Controller|Arduino mega|AT25600|1|-|
-|7.|Bold and Nuts|Fibre|-|15-20|-|
+|7.|Bolts and Nuts|Fibre|-|15-20|-|
  
 
 
@@ -19,7 +19,7 @@
 |Sl.no |Part Name |Material with which the part is made up of |Description about the part |Quantity required |Fabrication process if needed|
 |-----|-----------|--------------------------------------------|--------------------------|---------------------|---------------------------|
 |1.|Arm|Fibre rod|15X cm|3|Cutting the bottom part|
-|2.|Finger||3|Cutting|
-|3.|Servo motor|-|5V, rpm|3|-|
+|2.|Finger|Fibre rod|3|Cutting|
+|3.|Servo motor|-|5V, 50 rpm|3|-|
 |4.|Micro controller|Arduino mega|AT25600|1|-|
-|5.|Bold and Nuts|Fibre|-|15-20|-|
+|5.|Bolts and Nuts|Fibre|-|15-20|-|
