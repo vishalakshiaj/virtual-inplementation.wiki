@@ -23,3 +23,5 @@
 |3.|Servo motor|-|5V, 50 rpm|3|-|
 |4.|Controller|Arduino mega|AT25600|1|-|
 |5.|Bolts and Nuts|Fibre|-|15-20|-|
+
+### Flow chart of sub-system 01
