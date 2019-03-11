@@ -1,4 +1,4 @@
-### ### Bill of materials of sub system 1
+### ### ### Bill of materials of sub system 1
 
 
 |Sl.no |Part Name |Material with which the part is made up of |Description about the part |Quantity required |Fabrication process if needed|
@@ -31,9 +31,18 @@
 ### Flow chart of sub-system 02
 ![](https://user-images.githubusercontent.com/47130866/54144573-01d11f00-4452-11e9-94fe-6724ab51b780.PNG)
 
-### Circiut diagram of sub system 1 
+
+
+### Circuit diagram of sub system 1
+
+
+
+
+
+### Circuit diagram of sub system 2 
 
 ![](https://user-images.githubusercontent.com/47130866/54146379-dfd99b80-4455-11e9-92b6-0a955764ca23.png)
+
 
 
 
