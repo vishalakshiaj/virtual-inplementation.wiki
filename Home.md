@@ -44,6 +44,16 @@
 ![](https://user-images.githubusercontent.com/47130866/54146379-dfd99b80-4455-11e9-92b6-0a955764ca23.png)
 
 
+### 3D Modelling Sub system 1:
+![](https://user-images.githubusercontent.com/47130866/54328136-ce011f80-4632-11e9-9a25-dda576c1b94d.PNG)
+
+![](https://user-images.githubusercontent.com/47130866/54328138-cf324c80-4632-11e9-80f2-a29442e75a93.PNG)
+
+
+### 3D Modelling Sub system 2:
+![](https://user-images.githubusercontent.com/47130866/54328137-ce99b600-4632-11e9-9819-8793f1f7b4d3.PNG)
+![](https://user-images.githubusercontent.com/47130866/54328140-cf324c80-4632-11e9-8297-03f51808c259.PNG)
+![](https://user-images.githubusercontent.com/47130866/54328143-cfcae300-4632-11e9-8f57-e1d7b8990d6d.PNG)
 
 
 
