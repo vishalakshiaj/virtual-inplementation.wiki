@@ -36,11 +36,11 @@
 
 ### Circuit diagram of sub system 1
 
-![](https://user-images.githubusercontent.com/47130866/54146379-dfd99b80-4455-11e9-92b6-0a955764ca23.png)
+![](https://user-images.githubusercontent.com/47130866/54336213-732af080-4651-11e9-9cbb-c3bca1147507.jpg )
 
 ### Circuit diagram of sub system 2
 
-![](https://user-images.githubusercontent.com/47130866/54147474-419b0500-4458-11e9-8cb6-83ed053beaaf.png)
+![](https://user-images.githubusercontent.com/47130866/54336214-732af080-4651-11e9-9903-d1edcf114f16.jpg)
 
 
 
