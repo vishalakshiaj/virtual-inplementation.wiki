@@ -38,7 +38,7 @@
 
 ### Circuit diagram of sub system 1
 
-![](https://user-images.githubusercontent.com/47130866/54336214-732af080-4651-11e9-9903-d1edcf114f16.jpg)
+![](https://user-images.githubusercontent.com/47130866/56472021-1522d180-6477-11e9-9e3b-eea98c452460.PNG)
 
 
 ### Circuit diagram of sub system 2
